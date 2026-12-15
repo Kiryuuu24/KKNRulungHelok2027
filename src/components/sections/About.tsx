@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { gsap, useGSAP } from '../../lib/gsap-setup';
-const STATS: [number, string][] = [[2.932 , 'Penduduk'], [8, 'Dusun'], [1338, 'Hektare'], [11, 'Mahasiswa KKN']];
+const STATS: [number, string][] = [[2932 , 'Penduduk'], [8, 'Dusun'], [1338, 'Hektare'], [11, 'Mahasiswa KKN']];
 export default function About() {
   const root = useRef<HTMLElement>(null);
   useGSAP(() => {
