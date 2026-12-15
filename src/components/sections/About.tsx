@@ -15,6 +15,6 @@ export default function About() {
       <div><div className="lbl"><b>//</b> TENTANG DESA</div><h2 style={{ margin: '16px 0 24px' }}>Desa Rulung Helok</h2>
         <p style={{ maxWidth: '52ch', color: 'var(--mut)' }}>Desa Rulung Helok adalah salah satu dari 26 desa yang ada di Kecamatan Natar, Kabupaten Lampung Selatan. Desa ini diperkirakan sudah terbentuk sejak tahun1700 an, hal tersebut karna desa ini telah berumur 12 keturunan menurut cerita masyarakat setempat. Dengan dipimpin seorang tokoh adat lampung yang bergelar Tuan Kuasa. Baru kemudian setelah masa kemerdekaan Desa ini di bentuk pada tahun 1900-an.Sebagian penduduk desa berpendapatan dari hasil pertanian, perkebunan, dan ternak (ternak itik). Sebagian penduduk yang lain menghasilkan pendapatan-pendapatan dari usaha keluarga seperti pembuatan pakaian (penjahit), usaha angkutan umum, air siap minum (ASM), dan warung-warung sembako.</p>
         <div className="stats">{STATS.map(([n, t]) => <div key={t}><b data-n={n}>0</b>{t}</div>)}</div></div>
-      <div className="ph"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden><path d="M0 330 Q100 260 200 330 T400 300 V500 H0Z" /><path d="M0 400 Q120 350 240 400 T400 390 V500 H0Z" /><circle cx="300" cy="120" r="44" /></svg></div>
+     <div className="ph"><img src="/images/desa.png" alt="peta desa Rulung Helok" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} /></div>
     </div></section>);
 }

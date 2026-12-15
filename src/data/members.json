@@ -5,7 +5,7 @@
   "panggilan": "Mario",
   "peran": "Koordinator Desa",
   "jurusan": "Ilmu Hukum",
-  "foto": "",
+  "foto": "/images/members/mario.png",
   "thumb": "",
   "warna": "#8DBBF2",
   "skill": [
@@ -22,7 +22,7 @@
   "panggilan": "Feli",
   "peran": "Sekretaris",
   "jurusan": "Teknik Sipil",
-  "foto": "",
+  "foto": "/images/members/feli.png",
   "thumb": "",
   "warna": "#9ED8EE",
   "skill": [
@@ -39,7 +39,7 @@
   "panggilan": "Guren",
   "peran": "Sekretaris",
   "jurusan": "Agribisnis",
-  "foto": "",
+  "foto": "/images/members/guren.png",
   "thumb": "",
   "warna": "#A9B8F2",
   "skill": [
@@ -56,7 +56,7 @@
   "panggilan": "Alya",
   "peran": "Bendahara",
   "jurusan": "Hubungan Internasional",
-  "foto": "",
+  "foto": "/images/members/alya.png",
   "thumb": "",
   "warna": "#8FD3C9",
   "skill": [
@@ -73,7 +73,7 @@
   "panggilan": "Daffa",
   "peran": "PDD",
   "jurusan": "Peternakan",
-  "foto": "",
+  "foto": "/images/members/daffa.png",
   "thumb": "",
   "warna": "#B4CBF7",
   "skill": [
@@ -90,7 +90,7 @@
   "panggilan": "Caca",
   "peran": "PDD",
   "jurusan": "Administrasi Negara",
-  "foto": "",
+  "foto": "/images/members/caca.png",
   "thumb": "",
   "warna": "#7FC4E8",
   "skill": [
@@ -107,7 +107,7 @@
   "panggilan": "Salwa",
   "peran": "PDD",
   "jurusan": "Ilmu Hukum",
-  "foto": "",
+  "foto": "/images/members/salwa.png",
   "thumb": "",
   "warna": "#A3D5F5",
   "skill": [
@@ -124,7 +124,7 @@
   "panggilan": "Anggun",
   "peran": "Humas",
   "jurusan": "Ilmu Pemerintahan",
-  "foto": "",
+  "foto": "/images/members/anggun.png",
   "thumb": "",
   "warna": "#9BB5EE",
   "skill": [
@@ -141,7 +141,7 @@
   "panggilan": "Fita",
   "peran": "Humas",
   "jurusan": "Managemen",
-  "foto": "",
+  "foto": "/images/members/fita.png",
   "thumb": "",
   "warna": "#8CDCE0",
   "skill": [
@@ -158,7 +158,7 @@
   "panggilan": "Akhdan",
   "peran": "Logistik",
   "jurusan": "Pendidikan Dokter",
-  "foto": "",
+  "foto": "/images/members/akhdan.png",
   "thumb": "",
   "warna": "#B7D3F5",
   "skill": [
@@ -171,11 +171,11 @@
  },
  {
   "id": "m11",
-  "nama": "Davi T. Jaisy",
+  "nama": "Davi Tholiatul Jaisy",
   "panggilan": "Davi",
   "peran": "Logistik",
   "jurusan": "Teknik Informatika",
-  "foto": "",
+  "foto": "/images/members/davi.png",
   "thumb": "",
   "warna": "#9FD0F0",
   "skill": [

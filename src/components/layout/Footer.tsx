@@ -13,5 +13,5 @@ export default function Footer() {
   }, []);
   return (<>
     <div className="mq" aria-hidden><div ref={el}>{Array.from({ length: 8 }, (_, i) => <span key={i}>RULUNG HELOK<span>✦</span></span>)}</div></div>
-    <footer><span><span className="lg">LOGO</span>KKN Universitas Lampung 2027</span><span>© 2027 Tim KKN Rulung Helok</span></footer></>);
+    <footer><span><img src="/images/logo-kkn.jpeg" alt="Logo kkn unila 2027" style={{ height: 32, width: 'auto', marginRight: 8, verticalAlign: 'middle' }} />KKN Universitas Lampung 2027</span><span>© 2027 Tim KKN Rulung Helok</span></footer></>);
 }
