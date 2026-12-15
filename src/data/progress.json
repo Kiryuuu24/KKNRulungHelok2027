@@ -1,0 +1,82 @@
+[
+ {
+  "id": "p01",
+  "judul": "First Meet Kelompok KKN",
+  "status": "selesai",
+  "tanggalMulai": "2026-12-09",
+  "tanggalSelesai": "2026-12-09",
+  "pj": "m01",
+  "deskripsi": "Pengenalan Anggota kelompok serta pembentukan struktural",
+  "foto": ["/images/progress/firstmeet.jpg"]
+ },
+ {
+  "id": "p02",
+  "judul": "Pra-KKN",
+  "status": "berjalan",
+  "tanggalMulai": "2026-12-14",
+  "tanggalSelesai": "2026-12-16",
+  "pj": "m01",
+  "deskripsi": "Mengunjungi lokasi KKN serta survey posko KKN",
+  "foto": []
+ },
+ {
+  "id": "p03",
+  "judul": "Pendataan administrasi desa",
+  "status": "berjalan",
+  "tanggalMulai": "2026-12-12",
+  "tanggalSelesai": null,
+  "pj": "m02",
+  "deskripsi": "Merapikan arsip dan data surat menyurat bersama perangkat desa.",
+  "foto": []
+ },
+ {
+  "id": "p04",
+  "judul": "Pojok baca anak",
+  "status": "belum",
+  "tanggalMulai": "2027-01-05",
+  "tanggalSelesai": null,
+  "pj": "m06",
+  "deskripsi": "Menyiapkan pojok baca sederhana untuk anak-anak dusun.",
+  "foto": []
+ },
+ {
+  "id": "p05",
+  "judul": "Papan nama dusun",
+  "status": "selesai",
+  "tanggalMulai": "2026-12-06",
+  "tanggalSelesai": null,
+  "pj": "m10",
+  "deskripsi": "Pemasangan papan nama di dusun-dusun.",
+  "foto": []
+ },
+ {
+  "id": "p06",
+  "judul": "Pencatatan kas program",
+  "status": "berjalan",
+  "tanggalMulai": "2026-12-15",
+  "tanggalSelesai": null,
+  "pj": "m04",
+  "deskripsi": "Pencatatan dan pelaporan pemasukan dan pengeluaran kegiatan.",
+  "foto": []
+ },
+ {
+  "id": "p07",
+  "judul": "Kerja bakti jalan lingkungan",
+  "status": "belum",
+  "tanggalMulai": "2027-01-10",
+  "tanggalSelesai": null,
+  "pj": "m11",
+  "deskripsi": "Perbaikan jalan setapak bersama pemuda desa.",
+  "foto": []
+ },
+ {
+  "id": "p08",
+  "judul": "Laporan akhir dan serah terima",
+  "status": "belum",
+  "tanggalMulai": "2027-01-25",
+  "tanggalSelesai": null,
+  "pj": "m03",
+  "deskripsi": "Penyusunan laporan dan serah terima program ke perangkat desa.",
+  "foto": []
+ }
+]

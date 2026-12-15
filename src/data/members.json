@@ -1,0 +1,206 @@
+[
+ {
+  "id": "m01",
+  "nama": "Mario Antonio Barus",
+  "panggilan": "Mario",
+  "peran": "Koordinator Desa",
+  "jurusan": "Ilmu Hukum",
+  "foto": "",
+  "thumb": "",
+  "warna": "#8DBBF2",
+  "skill": [
+   "Memimpin rapat",
+   "Negosiasi",
+   "Ambil keputusan"
+  ],
+  "kutipan": "Kutipan singkat Mario diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "m02",
+  "nama": "Fitri Nopelia",
+  "panggilan": "Feli",
+  "peran": "Sekretaris",
+  "jurusan": "Teknik Sipil",
+  "foto": "",
+  "thumb": "",
+  "warna": "#9ED8EE",
+  "skill": [
+   "Notulen",
+   "Surat resmi",
+   "Arsip"
+  ],
+  "kutipan": "Kutipan singkat Feli diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "m03",
+  "nama": "Guretno Perti",
+  "panggilan": "Guretno",
+  "peran": "Sekretaris",
+  "jurusan": "Agribisnis",
+  "foto": "",
+  "thumb": "",
+  "warna": "#A9B8F2",
+  "skill": [
+   "Laporan",
+   "Administrasi",
+   "Teliti"
+  ],
+  "kutipan": "Kutipan singkat Guretno diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "m04",
+  "nama": "Alyaa Khofifah Putri W.",
+  "panggilan": "Alya",
+  "peran": "Bendahara",
+  "jurusan": "Hubungan Internasional",
+  "foto": "",
+  "thumb": "",
+  "warna": "#8FD3C9",
+  "skill": [
+   "Anggaran",
+   "Laporan kas",
+   "Teliti"
+  ],
+  "kutipan": "Kutipan singkat Alya diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "m05",
+  "nama": "Daffa Fauzan Kamilo",
+  "panggilan": "Dava",
+  "peran": "PDD",
+  "jurusan": "Peternakan",
+  "foto": "",
+  "thumb": "",
+  "warna": "#B4CBF7",
+  "skill": [
+   "Mengajar",
+   "Permainan edukatif",
+   "Sabar"
+  ],
+  "kutipan": "Kutipan singkat Dava diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "m06",
+  "nama": "Annisa Mufti Taqiyyah",
+  "panggilan": "Caca",
+  "peran": "PDD",
+  "jurusan": "Administrasi Negara",
+  "foto": "",
+  "thumb": "",
+  "warna": "#7FC4E8",
+  "skill": [
+   "Mengajar",
+   "Kreatif",
+   "Komunikatif"
+  ],
+  "kutipan": "Kutipan singkat Caca diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "m07",
+  "nama": "Salwa Nida'ul Khoiry",
+  "panggilan": "Salwa",
+  "peran": "PDD",
+  "jurusan": "Ilmu Hukum",
+  "foto": "",
+  "thumb": "",
+  "warna": "#A3D5F5",
+  "skill": [
+   "Mengajar",
+   "Bimbingan belajar",
+   "Sabar"
+  ],
+  "kutipan": "Kutipan singkat Salwa diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "m08",
+  "nama": "Anggun Zahra Danish' A.",
+  "panggilan": "Anggun",
+  "peran": "Humas",
+  "jurusan": "Ilmu Pemerintahan",
+  "foto": "",
+  "thumb": "",
+  "warna": "#9BB5EE",
+  "skill": [
+   "Sapa warga",
+   "Lobi",
+   "Komunikasi"
+  ],
+  "kutipan": "Kutipan singkat Anggun diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "m09",
+  "nama": "Fita Nahdia Azizah",
+  "panggilan": "Fita",
+  "peran": "Humas",
+  "jurusan": "Managemen",
+  "foto": "",
+  "thumb": "",
+  "warna": "#8CDCE0",
+  "skill": [
+   "Sapa warga",
+   "Menulis siaran",
+   "Relasi"
+  ],
+  "kutipan": "Kutipan singkat Fita diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "m10",
+  "nama": "Akhdan Praditya Rahman",
+  "panggilan": "Akhdan",
+  "peran": "Logistik",
+  "jurusan": "Pendidikan Dokter",
+  "foto": "",
+  "thumb": "",
+  "warna": "#B7D3F5",
+  "skill": [
+   "Logistik",
+   "Peralatan",
+   "Gesit"
+  ],
+  "kutipan": "Kutipan singkat Akhdan diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "m11",
+  "nama": "Davi T. Jaisy",
+  "panggilan": "Davi",
+  "peran": "Logistik",
+  "jurusan": "Teknik Informatika",
+  "foto": "",
+  "thumb": "",
+  "warna": "#9FD0F0",
+  "skill": [
+   "Logistik",
+   "Peralatan",
+   "Tukang dadakan"
+  ],
+  "kutipan": "Kutipan singkat Davi diisi nanti.",
+  "instagram": "@username"
+ },
+ {
+  "id": "dpl",
+  "nama": "Aryan Danil Mirza. BR, S.Ak., M.Sc.",
+  "panggilan": "Pak Arya",
+  "peran": "Dosen Pembimbing Lapangan",
+  "jurusan": "Universitas Lampung",
+  "foto": "",
+  "thumb": "",
+  "warna": "#6FA8E8",
+  "skill": [
+   "Pembimbing",
+   "Evaluasi program",
+   "Koordinasi LPPM"
+  ],
+  "kutipan": "Kutipan singkat DPL diisi nanti.",
+  "instagram": "@username"
+ }
+]

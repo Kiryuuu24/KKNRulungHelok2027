@@ -1,0 +1,50 @@
+[
+ {
+  "id": "g01",
+  "judul": "Firstmeet",
+  "warna": "#C9DEF8",
+  "foto": "/images/gallery/firstmeet.jpg"
+ },
+ {
+  "id": "g02",
+  "judul": "Pra-KKN",
+  "warna": "#B5D0F0",
+  "foto": "/images/gallery/prakkn.jpeg"
+ },
+ {
+  "id": "g03",
+  "judul": "Posyandu",
+  "warna": "#D6E6FA",
+  "foto": ""
+ },
+ {
+  "id": "g04",
+  "judul": "Survei dusun",
+  "warna": "#A9C9EE",
+  "foto": ""
+ },
+ {
+  "id": "g05",
+  "judul": "Kerja bakti",
+  "warna": "#BFD7F5",
+  "foto": ""
+ },
+ {
+  "id": "g06",
+  "judul": "Panen",
+  "warna": "#CFE2FA",
+  "foto": ""
+ },
+ {
+  "id": "g07",
+  "judul": "Rapat warga",
+  "warna": "#B0CBEF",
+  "foto": ""
+ },
+ {
+  "id": "g08",
+  "judul": "Papan dusun",
+  "warna": "#C4DAF6",
+  "foto": ""
+ }
+]
