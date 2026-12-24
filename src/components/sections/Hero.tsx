@@ -23,9 +23,9 @@ export default function Hero({ ready }: { ready: boolean }) {
         <svg data-d="30" viewBox="0 0 1200 200" preserveAspectRatio="none" style={{ height: '28%' }}><path d="M0 120 Q100 60 200 120 T400 110 T600 120 T800 100 T1000 120 T1200 110 V200 H0Z" /></svg>
       </div>
       <div className="wrap hero-t">
-        <div className="lbl"><b>//</b> JANUARI 2027 · 11 MAHASISWA + 1 DPL</div>
+        <div className="lbl"><b>//</b> JANUARI 2027 · 11 MAHASISWA KEREN</div>
         <h1 style={{ marginTop: 16 }}><span><em>KKN UNILA</em></span><span><em style={{ color: 'var(--ac)' }}>RULUNG HELOK</em></span></h1>
-        <p>Sebelas mahasiswa Universitas Lampung dan satu dosen pembimbing, satu desa, satu bulan kerja. Di sini tercatat siapa kami dan apa yang sudah dikerjakan.</p>
+        <p>Sebelas mahasiswa Universitas Lampung, satu desa, satu bulan kerja. Di sini tercatat siapa kami dan apa yang sudah dikerjakan.</p>
         <div className="cta"><a className="btn" href="#anggota" onClick={e => scrollToId(e, 'anggota')}>Kenalan sama tim</a><a className="btn g" href="#progress" onClick={e => scrollToId(e, 'progress')}>Lihat progress</a></div>
       </div>
       <div className="scr lbl"><i />SCROLL</div>
