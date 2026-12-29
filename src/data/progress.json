@@ -14,68 +14,108 @@
   "judul": "Pra-KKN",
   "status": "selesai",
   "tanggalMulai": "2026-12-14",
-  "tanggalSelesai": "2026-12-16",
+  "tanggalSelesai": "2026-12-14",
   "pj": "m01",
-  "deskripsi": "Mengunjungi lokasi KKN serta survey posko KKN",
-  "foto": []
+  "deskripsi": "Mengunjungi Desa Rulung Helok sebagai lokasi KKN",
+  "foto": ["/images/gallery/prakkn.jpeg"]
  },
  {
   "id": "p03",
   "judul": "Survey posko",
   "status": "selesai",
   "tanggalMulai": "2026-12-22",
-  "tanggalSelesai": null,
-  "pj": "m02",
+  "tanggalSelesai": "2026-12-22",
+  "pj": "m01",
   "deskripsi": "Survey posko tempat tinggal",
-  "foto": []
+  "foto": ["/images/progress/survey.jpeg"]
  },
  {
   "id": "p04",
-  "judul": "Pojok baca anak",
-  "status": "belum",
-  "tanggalMulai": "2027-01-05",
-  "tanggalSelesai": null,
-  "pj": "m06",
-  "deskripsi": "Menyiapkan pojok baca sederhana untuk anak-anak dusun.",
-  "foto": []
+  "judul": "Pelepasan",
+  "status": "selesai",
+  "tanggalMulai": "2026-12-29",
+  "tanggalSelesai": "2026-12-29",
+  "pj": "m01",
+  "deskripsi": "Pelepasan mahasiswa KKN oleh Gubernur Probvinsi Lampung.",
+  "foto": ["/images/progress/pelepasan.jpeg"]
  },
  {
   "id": "p05",
-  "judul": "Papan nama dusun",
-  "status": "selesai",
-  "tanggalMulai": "2026-12-06",
+  "judul": "Sosialisasi Anti-Bullying",
+  "status": "belum",
+  "tanggalMulai": null,
   "tanggalSelesai": null,
-  "pj": "m10",
-  "deskripsi": "Pemasangan papan nama di dusun-dusun.",
+  "pj": "m08",
+  "deskripsi": "Sosialisasi anti perundungan di SDN 01 Rulunghelok.",
   "foto": []
  },
  {
   "id": "p06",
-  "judul": "Pencatatan kas program",
-  "status": "berjalan",
-  "tanggalMulai": "2026-12-15",
+  "judul": "Usaha Tani",
+  "status": "belum",
+  "tanggalMulai": null,
+  "tanggalSelesai": null,
+  "pj": "m03",
+  "deskripsi": "Kegiatan penyuluhan terkait pertanian.",
+  "foto": []
+ },
+ {
+  "id": "p07",
+  "judul": "Anti Nyamuk : Bubuk Abate",
+  "status": "belum",
+  "tanggalMulai": null,
+  "tanggalSelesai": null,
+  "pj": "m10",
+  "deskripsi": "Pengecekan dan pembarian bubuk abate sebagai pencegahan perkembang biakan nyamuk.",
+  "foto": []
+ },
+ {
+  "id": "p08",
+  "judul": "APD Tani",
+  "status": "belum",
+  "tanggalMulai": null,
+  "tanggalSelesai": null,
+  "pj": "m03",
+  "deskripsi": "Penyuluhan terkait alat perlindungan diri pada pertanian.",
+  "foto": []
+ },
+ {
+  "id": "p09",
+  "judul": "Pemasangan Plang Dusun",
+  "status": "belum",
+  "tanggalMulai": null,
+  "tanggalSelesai": null,
+  "pj": "m01",
+  "deskripsi": "Pemasangan plang kayu sebagai penanda di setiap dusun.",
+  "foto": []
+ },
+ {
+  "id": "p10",
+  "judul": "Posyandu",
+  "status": "belum",
+  "tanggalMulai": null,
+  "tanggalSelesai": null,
+  "pj": "m04",
+  "deskripsi": "Membantu tenaga kesehatan terkait kegiatan di posyandu.",
+  "foto": []
+ },
+ {
+  "id": "p11",
+  "judul": "Kerja Bakti",
+  "status": "belum",
+  "tanggalMulai": null,
   "tanggalSelesai": null,
   "pj": "m04",
   "deskripsi": "Pencatatan dan pelaporan pemasukan dan pengeluaran kegiatan.",
   "foto": []
  },
  {
-  "id": "p07",
-  "judul": "Kerja bakti jalan lingkungan",
-  "status": "belum",
-  "tanggalMulai": "2027-01-10",
-  "tanggalSelesai": null,
-  "pj": "m11",
-  "deskripsi": "Perbaikan jalan setapak bersama pemuda desa.",
-  "foto": []
- },
- {
-  "id": "p08",
+  "id": "p12",
   "judul": "Laporan akhir dan serah terima",
   "status": "belum",
-  "tanggalMulai": "2027-01-25",
+  "tanggalMulai": null,
   "tanggalSelesai": null,
-  "pj": "m03",
+  "pj": "m02",
   "deskripsi": "Penyusunan laporan dan serah terima program ke perangkat desa.",
   "foto": []
  }
